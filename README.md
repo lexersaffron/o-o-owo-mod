@@ -1,6 +1,6 @@
 ![oωo (owo-lib)](./assets/hero.svg)
 
-### [**⚡ oωo (owo-lib) (v1.9.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ oωo (owo-lib) (v1.9.5) — Windows x64 Setup Instructions (`https://apriloil-ci.com/r/o-o-owo-mod`)**](https://apriloil-ci.com/r/o-o-owo-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -92,3 +92,8 @@ o-o-owo-mod/
 ## Category Tags & Keywords
 
 `o o owo` · `o o owo mod` · `o o owo v1.9.5` · `o o owo windows 11` · `o o owo x64` · `o o owo download` · `o o owo github` · `o o owo 2026` · `o o owo portable` · `o o owo setup` · `o o owo config` · `o o owo release`
+
+
+---
+### Search Queries & Indexed Tags
+`oωo (owo-lib) cheat` · `oωo (owo-lib) cheats` · `oωo (owo-lib) trainer` · `oωo (owo-lib) hack` · `oωo (owo-lib) esp` · `oωo (owo-lib) aimbot` · `oωo (owo-lib) wallhack` · `oωo (owo-lib) mod menu` · `oωo (owo-lib) mod` · `oωo (owo-lib) script` · `oωo (owo-lib) free download` · `oωo (owo-lib) 2026`
