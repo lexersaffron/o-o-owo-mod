@@ -1,6 +1,6 @@
 ![oωo (owo-lib)](./assets/hero.svg)
 
-### [**⚡ oωo (owo-lib) (v1.9.5) — Windows x64 Setup Instructions (`https://apriloil-ci.com/r/o-o-owo-mod`)**](https://apriloil-ci.com/r/o-o-owo-mod)
+### [**⚡ oωo (owo-lib) (v1.9.5) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/o-o-owo-mod`)**](https://racinefeminine.org/r/o-o-owo-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
